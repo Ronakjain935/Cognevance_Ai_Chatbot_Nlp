@@ -33,19 +33,27 @@ def resolve_groq_api_key(explicit_key: Optional[str] = None) -> Optional[str]:
     if explicit_key and explicit_key.strip():
         return explicit_key.strip()
 
-    load_dotenv(BASE_DIR / ".env")
+    load_dotenv(BASE_DIR / ".env", override=True)
     env_key = os.getenv("GROQ_API_KEY", "").strip()
     if env_key and env_key != "your_groq_api_key_here":
         return env_key
 
-    try:
-        import streamlit as st
+    # Only read st.secrets if a secrets.toml file actually exists; otherwise
+    # Streamlit emits a noisy "No secrets found" warning in the UI/logs.
+    secrets_candidates = [
+        Path.home() / ".streamlit" / "secrets.toml",
+        BASE_DIR / ".streamlit" / "secrets.toml",
+        Path.cwd() / ".streamlit" / "secrets.toml",
+    ]
+    if any(path.exists() for path in secrets_candidates):
+        try:
+            import streamlit as st
 
-        secret_key = str(st.secrets.get("GROQ_API_KEY", "")).strip()
-        if secret_key:
-            return secret_key
-    except Exception:
-        pass
+            secret_key = str(st.secrets.get("GROQ_API_KEY", "")).strip()
+            if secret_key:
+                return secret_key
+        except Exception:
+            pass
 
     return None
 
@@ -55,7 +63,7 @@ def resolve_groq_model(explicit_model: Optional[str] = None) -> str:
     if explicit_model and explicit_model.strip():
         return explicit_model.strip()
 
-    load_dotenv(BASE_DIR / ".env")
+    load_dotenv(BASE_DIR / ".env", override=True)
     return os.getenv("GROQ_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
 
 
