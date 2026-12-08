@@ -1,0 +1,30 @@
+Total patterns: 252
+Total intents: 18
+Train samples: 201 | Test samples: 51
+Test Accuracy: 0.8627 (86.27%)
+
+Classification Report (Hold-out Test Split):
+                             precision    recall  f1-score   support
+
+                  about_bot       1.00      1.00      1.00         2
+              about_company       1.00      1.00      1.00         2
+               capabilities       1.00      0.67      0.80         3
+               contact_info       1.00      1.00      1.00         3
+               creator_info       1.00      0.67      0.80         3
+                    goodbye       1.00      1.00      1.00         3
+                   greeting       1.00      0.67      0.80         3
+internship_duration_stipend       1.00      0.67      0.80         3
+     internship_eligibility       1.00      1.00      1.00         2
+            internship_info       0.67      0.67      0.67         3
+              ml_model_info       1.00      1.00      1.00         3
+            nlp_explanation       0.67      0.67      0.67         3
+            office_location       1.00      1.00      1.00         3
+           project_overview       0.60      1.00      0.75         3
+                   services       0.75      1.00      0.86         3
+     small_talk_how_are_you       0.75      1.00      0.86         3
+               technologies       0.67      0.67      0.67         3
+                     thanks       1.00      1.00      1.00         3
+
+                   accuracy                           0.86        51
+                  macro avg       0.89      0.87      0.87        51
+               weighted avg       0.89      0.86      0.86        51

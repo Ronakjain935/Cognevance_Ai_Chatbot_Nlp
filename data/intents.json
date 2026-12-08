@@ -1,0 +1,426 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Hello there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Hello chatbot",
+        "Hi assistant",
+        "Greetings",
+        "Namaste",
+        "Hey chatbot"
+      ],
+      "responses": [
+        "Hello! Welcome to the Cognevance Technologies AI Assistant. How can I help you today?",
+        "Hi there! I am the Cognevance NLP Chatbot. Ask me anything about our company, internships, services, or this AI project.",
+        "Greetings! How can I assist you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "Bye bye",
+        "See you later",
+        "See you soon",
+        "See you next time",
+        "Talk to you later",
+        "Talk soon bye",
+        "I am leaving bye",
+        "Good night bye",
+        "Catch you later",
+        "Exit chat",
+        "Quit chat",
+        "Have a nice day goodbye"
+      ],
+      "responses": [
+        "Goodbye! Thank you for chatting with the Cognevance AI Assistant. Have a great day!",
+        "See you later! Feel free to come back whenever you have more questions.",
+        "Take care and best wishes for your learning journey!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thank you so much",
+        "Thanks a lot",
+        "Many thanks",
+        "That was helpful thank you",
+        "Appreciate your help",
+        "Much appreciated thanks",
+        "Thanks for the info",
+        "Great help thank you",
+        "Awesome thanks",
+        "Thank you assistant",
+        "Thanks for helping",
+        "Helpful answer thanks"
+      ],
+      "responses": [
+        "You're welcome! Let me know if you need help with anything else.",
+        "Happy to help! Feel free to ask more questions anytime.",
+        "Glad I could assist you!"
+      ]
+    },
+    {
+      "tag": "about_bot",
+      "patterns": [
+        "Who are you?",
+        "What is your name?",
+        "Tell me about yourself",
+        "Are you a human or a bot?",
+        "Are you a chatbot?",
+        "Are you an AI assistant?",
+        "What kind of bot are you?",
+        "Who am I talking to?",
+        "What are you called?",
+        "Your name please",
+        "Introduce yourself chatbot",
+        "Tell me who you are",
+        "Are you a virtual assistant?",
+        "Describe yourself bot"
+      ],
+      "responses": [
+        "I am the Cognevance NLP Assistant, an intent-based AI chatbot built using Python, NLTK, TF-IDF, and Logistic Regression.",
+        "I am an intelligent intent-classification chatbot developed as a B.Tech internship project for Cognevance Technologies."
+      ]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": [
+        "What can you do?",
+        "How can you help me?",
+        "What are your features?",
+        "What topics can you answer?",
+        "Show me what you can do",
+        "What questions can I ask you?",
+        "Help me with features",
+        "List your capabilities",
+        "How do I use this chatbot?",
+        "What support can you provide?",
+        "What things do you know?",
+        "Tell me your features and capabilities",
+        "How can this assistant help?",
+        "What help do you offer?"
+      ],
+      "responses": [
+        "I can answer questions about Cognevance Technologies, its services, technology stack, internship program, eligibility, project architecture, NLP concepts, and contact details.",
+        "You can ask me about Cognevance internships, AI/software services, how this NLP chatbot works, or how to reach the Cognevance team."
+      ]
+    },
+    {
+      "tag": "about_company",
+      "patterns": [
+        "Tell me about Cognevance Technologies",
+        "What is Cognevance?",
+        "What does Cognevance Technologies do?",
+        "Cognevance company overview",
+        "Give me information about Cognevance",
+        "Who is Cognevance Technologies?",
+        "Describe Cognevance company",
+        "Cognevance company background",
+        "Why choose Cognevance Technologies?",
+        "What is the mission of Cognevance?",
+        "About Cognevance organization",
+        "Tell me more about Cognevance",
+        "Company profile of Cognevance",
+        "What is Cognevance known for?"
+      ],
+      "responses": [
+        "Cognevance Technologies is a technology and software solutions organization focused on building practical digital products, AI/ML applications, and mentoring aspiring engineers through hands-on projects.",
+        "Cognevance Technologies specializes in modern software engineering, data-driven solutions, and technical training programs for students and professionals."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you offer?",
+        "Tell me about Cognevance services",
+        "Do you offer AI solutions?",
+        "What kind of services does Cognevance deliver?",
+        "Services provided by the company",
+        "Do you offer web development services?",
+        "What solutions do you provide to clients?",
+        "Business and software services",
+        "Data analytics and AI services",
+        "Machine learning consulting services",
+        "What IT services are available?",
+        "List all company services",
+        "Custom software development services",
+        "Tell me about your client solutions"
+      ],
+      "responses": [
+        "Cognevance Technologies offers software development, web and mobile app engineering, data analytics, machine learning solutions, and technical upskilling internships.",
+        "Our core services include custom software engineering, AI and NLP automation, business intelligence dashboards, and cloud-ready web applications."
+      ]
+    },
+    {
+      "tag": "technologies",
+      "patterns": [
+        "What technologies do you use?",
+        "Tell me your tech stack",
+        "Which programming languages are used?",
+        "Do you use Python and Scikit-learn?",
+        "What tools power this chatbot?",
+        "Which frameworks are used here?",
+        "Tech stack details",
+        "What libraries are required for this project?",
+        "Is this built with Streamlit and NLTK?",
+        "Software tools and technologies",
+        "Which technologies are used in Cognevance?",
+        "What Python packages does this project use?",
+        "Tell me about the technology stack",
+        "Tools and libraries used"
+      ],
+      "responses": [
+        "This chatbot project uses Python, NLTK for NLP preprocessing, Scikit-learn (TF-IDF Vectorizer + Logistic Regression) for machine learning, JSON for intent data, and Streamlit for the web interface.",
+        "At Cognevance, common technologies include Python, Scikit-learn, NLTK, Streamlit, modern web frameworks, SQL/NoSQL databases, and cloud platforms."
+      ]
+    },
+    {
+      "tag": "internship_info",
+      "patterns": [
+        "Tell me about the internship",
+        "How is the Cognevance internship program?",
+        "Do you offer internships?",
+        "Internship opportunities at Cognevance",
+        "What do interns learn in the program?",
+        "Explain the AI internship program",
+        "Internship program details please",
+        "How can I join the Cognevance internship?",
+        "Is there a summer or winter internship program?",
+        "Tell me about B.Tech internship program",
+        "Overview of Cognevance internship",
+        "What happens during the internship?",
+        "Tell me about the AI ML internship",
+        "Internship details at Cognevance"
+      ],
+      "responses": [
+        "The Cognevance Technologies internship gives B.Tech and CS students hands-on experience building real-world projects like this NLP-based AI chatbot, covering data preparation, ML modeling, testing, and deployment.",
+        "Cognevance offers structured technical internships where students learn practical Python development, machine learning workflows, Git/GitHub collaboration, and project documentation."
+      ]
+    },
+    {
+      "tag": "internship_eligibility",
+      "patterns": [
+        "Who can apply for the internship?",
+        "What is the eligibility for the internship?",
+        "Can B.Tech CSE students apply?",
+        "Who is eligible to apply?",
+        "Are freshers or beginners eligible to apply?",
+        "What skills are needed to apply?",
+        "Prerequisites and eligibility for joining",
+        "Do I need prior experience to apply?",
+        "What qualification is required to apply?",
+        "Can final year students apply for internship?",
+        "Eligibility criteria for students",
+        "Who can join this program?",
+        "Required skills and eligibility",
+        "Am I eligible as a B.Tech student?"
+      ],
+      "responses": [
+        "B.Tech, BCA, MCA, and Computer Science students with basic programming interest and eagerness to learn Python, Git, and foundational ML concepts are eligible to apply.",
+        "Beginners are welcome! Basic familiarity with Python and logical problem-solving is enough to start, and mentorship is provided throughout the project."
+      ]
+    },
+    {
+      "tag": "internship_duration_stipend",
+      "patterns": [
+        "How long is the internship?",
+        "What is the duration of the internship?",
+        "Will I get an internship certificate?",
+        "Is the internship paid or unpaid?",
+        "Do you provide a completion certificate?",
+        "Tell me the stipend and duration details",
+        "Internship timeline in weeks or months",
+        "How many weeks is the duration?",
+        "Do interns get a certificate and stipend?",
+        "Duration and certificate details",
+        "How many months does it last?",
+        "Is there a stipend for interns?",
+        "Completion certificate details",
+        "What is the time duration?"
+      ],
+      "responses": [
+        "Internship durations typically range from 4 to 12 weeks depending on the academic track. Upon successful project submission, interns receive an official Completion Certificate.",
+        "Stipend and duration details vary by batch and project track. Please contact the Cognevance HR or internship coordinator for the current cohort terms."
+      ]
+    },
+    {
+      "tag": "project_overview",
+      "patterns": [
+        "Tell me about this chatbot project",
+        "How does this chatbot work?",
+        "Explain the project architecture",
+        "What is the workflow of this AI chatbot?",
+        "Is this a generative AI or LLM chatbot?",
+        "How does the chatbot classify user messages?",
+        "Explain the pipeline from input to response",
+        "What is an intent-based chatbot?",
+        "How does intent prediction work in this project?",
+        "Summarize this chatbot project",
+        "Project overview and workflow",
+        "How are responses generated in this project?",
+        "Explain how the chatbot works",
+        "Architecture of the chatbot project"
+      ],
+      "responses": [
+        "This is an intent-based NLP chatbot (not an LLM). It cleans user text with NLTK, converts it to numerical features using TF-IDF, predicts the user's intent with Logistic Regression, and picks a matching response if confidence exceeds the threshold.",
+        "The pipeline has 4 steps: (1) Text preprocessing (lowercasing, cleaning, tokenization, stopword removal, stemming), (2) TF-IDF vectorization, (3) Logistic Regression intent classification, and (4) Confidence-checked response selection."
+      ]
+    },
+    {
+      "tag": "nlp_explanation",
+      "patterns": [
+        "What is NLP?",
+        "Explain tokenization and stemming",
+        "What is stopword removal in NLP?",
+        "How do you preprocess text?",
+        "What is TF-IDF Vectorizer?",
+        "Why do we clean text in NLP?",
+        "Difference between tokenization and stemming",
+        "Explain Natural Language Processing",
+        "How does Porter Stemmer work?",
+        "Why remove punctuation and stopwords?",
+        "Explain NLP preprocessing steps",
+        "What does stemming mean in NLP?",
+        "How does TF-IDF work?",
+        "Tell me about text cleaning and tokenization"
+      ],
+      "responses": [
+        "Natural Language Processing (NLP) helps computers understand human text. In this project, we lowercase text, remove punctuation, tokenize sentences into words, filter common stopwords, stem words to their root form using PorterStemmer, and convert them to numbers using TF-IDF.",
+        "TF-IDF (Term Frequency-Inverse Document Frequency) measures how important a word is in a sentence compared to the entire dataset, helping the machine learning model focus on meaningful keywords."
+      ]
+    },
+    {
+      "tag": "ml_model_info",
+      "patterns": [
+        "Which machine learning model do you use?",
+        "Why use Logistic Regression?",
+        "How is the ML model trained and evaluated?",
+        "What is the confidence threshold in the model?",
+        "How do you check model accuracy?",
+        "Explain classification report and accuracy",
+        "Where is the trained model saved?",
+        "How does Logistic Regression predict_proba work?",
+        "Why use Logistic Regression instead of deep learning?",
+        "Model training and evaluation details",
+        "Tell me about the ML classifier",
+        "How accurate is the Logistic Regression model?",
+        "Explain how the machine learning model works",
+        "Which algorithm classifies intents?"
+      ],
+      "responses": [
+        "We use Scikit-learn's Logistic Regression classifier trained on TF-IDF features. It is fast, interpretable, accurate for small-to-medium intent datasets, and outputs probability scores via predict_proba.",
+        "During training, the dataset is split into training and testing sets, evaluated using accuracy and a classification report, and saved with joblib inside the models/ folder."
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "patterns": [
+        "How can I contact Cognevance?",
+        "What is your email address?",
+        "Give me the contact phone number",
+        "How do I reach the coordinator?",
+        "Contact details and website link",
+        "Contact information please",
+        "Where can I email my resume?",
+        "Customer support email address",
+        "How to get in touch with Cognevance?",
+        "Phone and email contact details",
+        "Share your contact email",
+        "How do I contact the team?",
+        "Support contact details",
+        "Where can I reach out for queries?"
+      ],
+      "responses": [
+        "You can reach Cognevance Technologies via email at contact@cognevance.example.com or through the official internship communication channel shared in your onboarding guide.",
+        "For project or internship queries, please contact your Cognevance mentor or email contact@cognevance.example.com."
+      ]
+    },
+    {
+      "tag": "office_location",
+      "patterns": [
+        "Where is Cognevance located?",
+        "What is your office address?",
+        "Is the internship remote or onsite?",
+        "Can I work from home remotely?",
+        "Work mode remote or hybrid details",
+        "Which city is the office located in?",
+        "Do you offer remote online internships?",
+        "Office location of Cognevance Technologies",
+        "Is this a hybrid or remote work mode?",
+        "Office address and location",
+        "Where is your office situated?",
+        "Is remote work allowed?",
+        "Work from home or office location?",
+        "Tell me about the work mode and office"
+      ],
+      "responses": [
+        "Cognevance Technologies supports flexible remote and hybrid collaboration models for student internships, allowing B.Tech students across regions to participate online.",
+        "This internship project can be completed remotely using VS Code, Python, GitHub, and Streamlit Community Cloud."
+      ]
+    },
+    {
+      "tag": "small_talk_how_are_you",
+      "patterns": [
+        "How are you?",
+        "How are you doing?",
+        "How is it going?",
+        "What's up?",
+        "Are you doing good?",
+        "How is your day going?",
+        "Everything good with you?",
+        "How do you do?",
+        "Are you doing well today?",
+        "Hope you are doing well",
+        "How are things going?",
+        "You doing okay?",
+        "How is everything?",
+        "How are you feeling today?"
+      ],
+      "responses": [
+        "I'm doing great and ready to answer your questions! How can I assist you today?",
+        "All systems are running smoothly! What would you like to know about Cognevance or this NLP chatbot?"
+      ]
+    },
+    {
+      "tag": "creator_info",
+      "patterns": [
+        "Who created you?",
+        "Who built this chatbot?",
+        "Who is your developer?",
+        "Who made this project?",
+        "Tell me about the developer",
+        "Was this built by an intern?",
+        "Who programmed this chatbot?",
+        "Who is the author of this chatbot?",
+        "Tell me about your creator",
+        "Which student built this project?",
+        "Who developed you?",
+        "Creator and developer details",
+        "Who wrote the code for this bot?",
+        "Who designed this chatbot?"
+      ],
+      "responses": [
+        "I was developed as a B.Tech Computer Science internship project for Cognevance Technologies using Python, NLTK, Scikit-learn, and Streamlit.",
+        "This chatbot was built by a Cognevance Technologies intern to demonstrate practical NLP and machine learning intent classification."
+      ]
+    }
+  ],
+  "fallback_responses": [
+    "I'm sorry, I didn't quite understand that. Could you please rephrase your question?",
+    "Hmm, I'm not confident I understood your request. You can ask me about Cognevance Technologies, internships, services, NLP concepts, or how this chatbot works.",
+    "I'm still learning! Try asking about our internship program, technologies used, or Cognevance services."
+  ]
+}
